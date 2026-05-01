@@ -13,7 +13,8 @@
       "PowerShell(Get-NetTCPConnection *)",
       "Bash(npx --yes next build)",
       "Bash(taskkill /F /IM node.exe)",
-      "PowerShell(Stop-Process *)"
+      "PowerShell(Stop-Process *)",
+      "Bash(git add *)"
     ]
   }
 }
